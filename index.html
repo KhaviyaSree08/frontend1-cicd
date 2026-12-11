@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple frontend application for a Jenkins and Docker CI/CD deployment demo.">
+  <title>LaunchPad | CI/CD Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="LaunchPad home"><span class="brand-mark">L</span> LaunchPad</a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR FIRST CI/CD DEPLOYMENT</p>
+        <h1>Build it.<br><span>Ship it.</span> Share it.</h1>
+        <p class="hero-copy">A lightweight frontend application, ready to be packaged with Docker and deployed automatically using Jenkins.</p>
+        <a class="primary-button" href="#features">Explore the app <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-card" aria-label="Deployment workflow illustration">
+        <div class="card-top"><span></span><span></span><span></span><small>deployment-status</small></div>
+        <div class="terminal">
+          <p><span class="terminal-green">✓</span> Source code ready</p>
+          <p><span class="terminal-green">✓</span> Docker image prepared</p>
+          <p><span class="terminal-green">✓</span> Pipeline configuration added</p>
+          <div class="terminal-line"><span>$</span> deploy --environment production<span class="cursor"></span></div>
+        </div>
+        <div class="status"><span class="status-dot"></span> Ready for your pipeline</div>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="section-heading">
+        <p class="eyebrow">SIMPLE BY DESIGN</p>
+        <h2>Everything starts with a commit.</h2>
+        <p>This demo gives you a small, clear frontend to use while learning the deployment workflow.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon purple">01</div>
+          <h3>Version control</h3>
+          <p>Store your source code in GitHub and track every change.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon blue">02</div>
+          <h3>Automated build</h3>
+          <p>Let Jenkins run the pipeline whenever you update the repository.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon green">03</div>
+          <h3>Container deployment</h3>
+          <p>Package the site with Docker and serve it through Nginx.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div>
+        <p class="eyebrow">TRY THE INTERACTION</p>
+        <h2>A tiny app with a real purpose.</h2>
+        <p>Click the button to confirm that JavaScript is working. Later, change this text and push a new commit to test your CI/CD pipeline.</p>
+      </div>
+      <div class="interactive-panel">
+        <p class="panel-label">FRONTEND CHECK</p>
+        <p id="check-message" aria-live="polite">Waiting for your test…</p>
+        <button id="test-button" type="button">Test JavaScript</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>LaunchPad · Frontend CI/CD learning project</p>
+    <p>HTML · CSS · JavaScript · Docker · Jenkins</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
